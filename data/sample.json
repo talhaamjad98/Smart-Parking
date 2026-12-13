@@ -1,0 +1,111 @@
+{
+  "lots": [
+    {
+      "id": "lot-north",
+      "name": "North Campus Hub",
+      "address": "100 University Avenue",
+      "city": "Demo City",
+      "lat": 40.7128,
+      "lng": -74.006,
+      "hourlyPrice": 3.5,
+      "covered": true,
+      "ev": true,
+      "spaces": [
+        { "id": "north-01", "label": "N-01", "covered": true, "ev": true, "status": "Free" },
+        { "id": "north-02", "label": "N-02", "covered": true, "ev": false, "status": "Free" },
+        { "id": "north-03", "label": "N-03", "covered": false, "ev": true, "status": "Occupied" },
+        { "id": "north-04", "label": "N-04", "covered": true, "ev": true, "status": "Free" },
+        { "id": "north-05", "label": "N-05", "covered": false, "ev": false, "status": "Reserved" },
+        { "id": "north-06", "label": "N-06", "covered": true, "ev": false, "status": "Free" },
+        { "id": "north-07", "label": "N-07", "covered": false, "ev": true, "status": "Free" },
+        { "id": "north-08", "label": "N-08", "covered": true, "ev": false, "status": "Occupied" },
+        { "id": "north-09", "label": "N-09", "covered": false, "ev": false, "status": "Free" },
+        { "id": "north-10", "label": "N-10", "covered": true, "ev": true, "status": "Free" },
+        { "id": "north-11", "label": "N-11", "covered": false, "ev": false, "status": "Free" },
+        { "id": "north-12", "label": "N-12", "covered": true, "ev": false, "status": "Reserved" }
+      ]
+    },
+    {
+      "id": "lot-library",
+      "name": "Library Square",
+      "address": "240 Scholar Street",
+      "city": "Demo City",
+      "lat": 40.7184,
+      "lng": -74.0012,
+      "hourlyPrice": 2.75,
+      "covered": false,
+      "ev": true,
+      "spaces": [
+        { "id": "library-01", "label": "L-01", "covered": false, "ev": false, "status": "Free" },
+        { "id": "library-02", "label": "L-02", "covered": false, "ev": true, "status": "Free" },
+        { "id": "library-03", "label": "L-03", "covered": true, "ev": false, "status": "Occupied" },
+        { "id": "library-04", "label": "L-04", "covered": false, "ev": false, "status": "Free" },
+        { "id": "library-05", "label": "L-05", "covered": true, "ev": true, "status": "Reserved" },
+        { "id": "library-06", "label": "L-06", "covered": false, "ev": false, "status": "Free" },
+        { "id": "library-07", "label": "L-07", "covered": false, "ev": true, "status": "Free" },
+        { "id": "library-08", "label": "L-08", "covered": true, "ev": false, "status": "Occupied" },
+        { "id": "library-09", "label": "L-09", "covered": false, "ev": false, "status": "Free" },
+        { "id": "library-10", "label": "L-10", "covered": false, "ev": true, "status": "Free" },
+        { "id": "library-11", "label": "L-11", "covered": true, "ev": false, "status": "Free" },
+        { "id": "library-12", "label": "L-12", "covered": false, "ev": false, "status": "Free" },
+        { "id": "library-13", "label": "L-13", "covered": true, "ev": true, "status": "Free" },
+        { "id": "library-14", "label": "L-14", "covered": false, "ev": false, "status": "Free" },
+        { "id": "library-15", "label": "L-15", "covered": false, "ev": false, "status": "Free" }
+      ]
+    },
+    {
+      "id": "lot-south",
+      "name": "South Stadium Garage",
+      "address": "55 Athletic Way",
+      "city": "Demo City",
+      "lat": 40.7061,
+      "lng": -74.0092,
+      "hourlyPrice": 4.25,
+      "covered": true,
+      "ev": true,
+      "spaces": [
+        { "id": "south-01", "label": "S-01", "covered": true, "ev": true, "status": "Free" },
+        { "id": "south-02", "label": "S-02", "covered": true, "ev": false, "status": "Occupied" },
+        { "id": "south-03", "label": "S-03", "covered": true, "ev": true, "status": "Free" },
+        { "id": "south-04", "label": "S-04", "covered": true, "ev": false, "status": "Reserved" },
+        { "id": "south-05", "label": "S-05", "covered": false, "ev": true, "status": "Free" },
+        { "id": "south-06", "label": "S-06", "covered": true, "ev": true, "status": "Free" },
+        { "id": "south-07", "label": "S-07", "covered": false, "ev": false, "status": "Occupied" },
+        { "id": "south-08", "label": "S-08", "covered": true, "ev": false, "status": "Free" },
+        { "id": "south-09", "label": "S-09", "covered": false, "ev": true, "status": "Free" },
+        { "id": "south-10", "label": "S-10", "covered": true, "ev": false, "status": "Free" },
+        { "id": "south-11", "label": "S-11", "covered": true, "ev": true, "status": "Reserved" },
+        { "id": "south-12", "label": "S-12", "covered": false, "ev": false, "status": "Free" },
+        { "id": "south-13", "label": "S-13", "covered": true, "ev": false, "status": "Occupied" },
+        { "id": "south-14", "label": "S-14", "covered": true, "ev": true, "status": "Free" },
+        { "id": "south-15", "label": "S-15", "covered": false, "ev": false, "status": "Free" },
+        { "id": "south-16", "label": "S-16", "covered": true, "ev": false, "status": "Free" },
+        { "id": "south-17", "label": "S-17", "covered": false, "ev": true, "status": "Free" },
+        { "id": "south-18", "label": "S-18", "covered": true, "ev": true, "status": "Free" }
+      ]
+    }
+  ],
+  "accounts": [
+    {
+      "id": "driver-demo",
+      "email": "driver@demo.com",
+      "name": "Demo Driver",
+      "role": "driver",
+      "salt": "07cfd97a076f067521ce7438c921845a",
+      "passwordHash": "1842af99bdd26e399994e0eb4779f1cc38e3edcf4ca6c740256d362ae5f950a6",
+      "remindersEnabled": true
+    },
+    {
+      "id": "admin-demo",
+      "email": "admin@demo.com",
+      "name": "Demo Admin",
+      "role": "admin",
+      "salt": "b72ffd2a9b11e68d8b7c8e9e0faecaf9",
+      "passwordHash": "18a5d734662c5b1b6b803ec7d2effba2ca7ee4609229ab158bbed45e97253c5a",
+      "remindersEnabled": true
+    }
+  ],
+  "bookings": [],
+  "favorites": [],
+  "occupancyLog": []
+}

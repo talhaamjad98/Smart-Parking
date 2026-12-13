@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#12372a" />
+    <title>Smart Parking</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+    <header class="site-header">
+      <a class="brand" href="#lots" aria-label="Smart Parking home">
+        <span aria-hidden="true">SP</span> Smart Parking
+      </a>
+      <nav aria-label="Primary navigation">
+        <a href="#lots">Lots</a>
+        <a href="#history">My bookings</a>
+        <a id="admin-nav" href="#admin" hidden>Admin</a>
+        <a href="#login" id="login-nav">Login</a>
+        <button id="logout-button" type="button" hidden>Logout</button>
+      </nav>
+    </header>
+    <main id="main" tabindex="-1"></main>
+    <div id="live-region" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+    <script type="module" src="./src/app.js"></script>
+  </body>
+</html>
