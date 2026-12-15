@@ -24,6 +24,33 @@ export async function initStore() {
   const saved = localStorage.getItem(STORAGE_KEY);
   if (saved) {
     data = JSON.parse(saved);
+    const finlandLots = {
+      "lot-north": {
+        name: "University of Helsinki Campus",
+        address: "Unioninkatu 33",
+        city: "Helsinki",
+        lat: 60.1712,
+        lng: 24.9503,
+      },
+      "lot-library": {
+        name: "Central Library Oodi",
+        address: "Töölönlahdenkatu 4",
+        city: "Helsinki",
+        lat: 60.1739,
+        lng: 24.9382,
+      },
+      "lot-south": {
+        name: "Helsinki Olympic Stadium",
+        address: "Paavo Nurmen tie 1",
+        city: "Helsinki",
+        lat: 60.1864,
+        lng: 24.9263,
+      },
+    };
+    data.lots = (data.lots || []).map((lot) => ({
+      ...lot,
+      ...(finlandLots[lot.id] || {}),
+    }));
   } else {
     data = await loadSample();
   }

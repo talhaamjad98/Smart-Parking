@@ -1,6 +1,6 @@
 # Smart Parking
 
-A plain HTML, CSS, and JavaScript university parking prototype. It runs without a framework or build step and stores demo state in browser `localStorage`.
+A plain HTML, CSS, and JavaScript parking prototype for Helsinki, Finland. It runs without a framework or build step and stores demo state in browser `localStorage`.
 
 ## Run locally
 

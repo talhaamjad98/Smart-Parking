@@ -51,11 +51,11 @@ function updateNavigation() {
 }
 
 function formatMoney(value) {
-  return new Intl.NumberFormat("en-US", { style: "currency", currency: "USD" }).format(value);
+  return new Intl.NumberFormat("fi-FI", { style: "currency", currency: "EUR" }).format(value);
 }
 
 function formatDate(value) {
-  return new Intl.DateTimeFormat("en-US", { dateStyle: "medium", timeStyle: "short" }).format(
+  return new Intl.DateTimeFormat("fi-FI", { dateStyle: "medium", timeStyle: "short" }).format(
     new Date(value),
   );
 }
@@ -140,16 +140,16 @@ function freeCount(lot) {
 async function renderLots() {
   main.innerHTML = `
     <section class="hero">
-      <div><p class="lead">Find parking across your university</p><h1>Park with less circling.</h1></div>
+      <div><p class="lead">Find parking across Helsinki, Finland</p><h1>Park with less circling.</h1></div>
       <div class="simulator" aria-label="Sensor simulator status">
         <span class="badge">Simulated data</span>
         <span id="last-update">Last update: not yet run</span>
       </div>
     </section>
     <form class="filters" id="filters">
-      <label>Maximum price ($/hour)<input name="maxPrice" type="number" min="0" step="0.25" /></label>
-      <label>Destination latitude<input name="lat" type="number" step="any" value="40.7128" /></label>
-      <label>Destination longitude<input name="lng" type="number" step="any" value="-74.0060" /></label>
+      <label>Maximum price (€/hour)<input name="maxPrice" type="number" min="0" step="0.25" /></label>
+      <label>Destination latitude<input name="lat" type="number" step="any" value="60.1712" /></label>
+      <label>Destination longitude<input name="lng" type="number" step="any" value="24.9503" /></label>
       <label>Maximum distance (km)<input name="maxDistance" type="number" min="0" step="0.5" /></label>
       <label class="check-label"><input name="covered" type="checkbox" /> Covered</label>
       <label class="check-label"><input name="ev" type="checkbox" /> EV charging</label>
@@ -216,7 +216,7 @@ function drawLots(mapMode = false, filters = {}, destination = null) {
     return;
   }
   try {
-    const map = L.map("map").setView([40.7128, -74.006], 13);
+    const map = L.map("map").setView([60.1712, 24.9503], 13);
     L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
       attribution: "&copy; OpenStreetMap contributors",
     }).addTo(map);
@@ -269,7 +269,7 @@ function startSensorSimulator() {
       });
     });
     store.saveState(state);
-    const timeText = new Intl.DateTimeFormat("en-US", { timeStyle: "medium" }).format(new Date());
+    const timeText = new Intl.DateTimeFormat("fi-FI", { timeStyle: "medium" }).format(new Date());
     const updateLabel = document.querySelector("#last-update");
     if (updateLabel) updateLabel.textContent = `Last update: ${timeText}`;
     if (Date.now() - lastAnnouncement >= 5000) {
@@ -602,9 +602,9 @@ function editLot(lotId) {
       <form id="lot-form">
         <label>Name<input name="name" required value="${escapeHtml(lot?.name || "")}" /></label>
         <label>Address<input name="address" required value="${escapeHtml(lot?.address || "")}" /></label>
-        <label>City<input name="city" required value="${escapeHtml(lot?.city || "Demo City")}" /></label>
-        <label>Latitude<input name="lat" type="number" step="any" required value="${lot?.lat ?? 40.7128}" /></label>
-        <label>Longitude<input name="lng" type="number" step="any" required value="${lot?.lng ?? -74.006}" /></label>
+        <label>City<input name="city" required value="${escapeHtml(lot?.city || "Helsinki")}" /></label>
+        <label>Latitude<input name="lat" type="number" step="any" required value="${lot?.lat ?? 60.1712}" /></label>
+        <label>Longitude<input name="lng" type="number" step="any" required value="${lot?.lng ?? 24.9503}" /></label>
         <label>Hourly price<input name="hourlyPrice" type="number" min="0" step="0.25" required value="${lot?.hourlyPrice ?? 3}" /></label>
         <label class="check-label"><input name="covered" type="checkbox" ${lot?.covered ? "checked" : ""} /> Covered</label>
         <label class="check-label"><input name="ev" type="checkbox" ${lot?.ev ? "checked" : ""} /> EV charging</label>
